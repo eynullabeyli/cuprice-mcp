@@ -40,15 +40,15 @@ claude mcp add --transport http cuprice https://mcp.cuprice.io/mcp
 ```bash
 git clone https://github.com/eynullabeyli/cuprice-mcp.git
 cd cuprice-mcp
-npm install
-npm run build
-npm start
+pnpm install
+pnpm run build
+pnpm start
 ```
 
 The HTTP server listens on `:5000` by default and exposes `POST /mcp`. For local stdio usage, run:
 
 ```bash
-npm run start:stdio
+pnpm run start:stdio
 ```
 
 ## Configuration
@@ -75,8 +75,8 @@ docker compose up --build -d
 ## Development
 
 ```bash
-npm run dev
-npm test
+pnpm run dev
+pnpm test
 ```
 
 ## Links
