@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "MCP server for Cuprice pricing platform",
   "main": "dist/src/server.js",
+  "packageManager": "pnpm@10.26.1",
   "type": "module",
   "scripts": {
     "build": "tsc",
@@ -29,5 +30,10 @@
     "@types/node": "^24.7.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }
